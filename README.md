@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Denys 👋
 
-<!--
-**DenysovDenys/DenysovDenys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Software Engineer
 
-Here are some ideas to get you started:
+I'm focused on building backend applications with Java and the Spring ecosystem. I enjoy designing REST APIs, working with databases, and writing clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📚 Current Focus
+
+- Improving Java and Spring Boot skills
+- Backend application architecture
+- Database design and performance
+- Spring Security and application security
+- Automated testing
+
+---
+
+*Always learning and building.*
